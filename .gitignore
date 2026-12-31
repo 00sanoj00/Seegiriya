@@ -1,0 +1,5 @@
+node_modules/
+fb_video/
+*.log
+.DS_Store
+.vscode/

@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.jpg binary
+index.html linguist-generated -diff
+src/assets.js linguist-generated -diff
+src/data.js linguist-generated -diff
+src/ele_data.js linguist-generated -diff
+src/intro_data.js linguist-generated -diff
+src/story_data.js linguist-generated -diff
+src/voice_data.js linguist-generated -diff

@@ -1,0 +1,11 @@
+{
+  "name": "seegiriya",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sigiriya, the Lion Rock of Sri Lanka, as one offline 3D web page made with three.js",
+  "license": "AGPL-3.0-or-later",
+  "author": "00sanoj00",
+  "repository": { "type": "git", "url": "https://github.com/00sanoj00/Seegiriya.git" },
+  "scripts": { "build": "node src/build.mjs" },
+  "devDependencies": { "esbuild": "0.28.2", "three": "0.188.0" }
+}
