@@ -42,4 +42,4 @@ The AGPL covers this project's own code, drawings and text. The parts below were
 | Outlines of water and paddy fields | © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors | [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) |
 | Elevation: [Terrain Tiles on AWS](https://registry.opendata.aws/terrain-tiles/) | SRTM and GMTED2010 data courtesy of the U.S. Geological Survey; ETOPO1 from the U.S. National Oceanic and Atmospheric Administration | public domain |
 
-The books and articles behind the story are listed on the page itself, under "කතාව ඇත්තද?".
+The books and articles behind the story are listed on the page itself, next to the notes on which parts of it are true.

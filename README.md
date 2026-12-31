@@ -1,4 +1,4 @@
-# සීගිරිය 3D (Sigiriya)
+# Sigiriya 3D
 
 Sigiriya, the Lion Rock of Sri Lanka, as a 3D place you can walk through in the browser. Everything is in one file, [`index.html`](index.html). It needs no server and works offline.
 
@@ -62,16 +62,14 @@ If you publish your own version, put the address of your source code in `reposit
 
 Copyright (C) 2026 00sanoj00
 
+There is one rule: **if you publish something that uses this, it must be open source too.**
+
 This project is free software under the [GNU Affero General Public License](LICENSE), version 3 or later. In short:
 
 - You may use it, change it and share it, also commercially.
-- **If you publish it or anything built on it, including on a web site, you must give people the complete source code under this same license.**
+- If you publish it or anything built on it, including on a web site, you must give people the complete source code under this same license.
 - You must keep the copyright and license notices.
 
 The text in `LICENSE` is what counts, not this summary.
 
 Photographs, models, fonts and libraries made by others keep their own licenses. They are listed in [THIRD_PARTY.md](THIRD_PARTY.md), and their credits must stay as well.
-
-## සිංහලෙන්
-
-මේක ඕනම කෙනෙකුට නොමිලේ පාවිච්චි කරන්න, වෙනස් කරන්න, බෙදාගන්න පුළුවන්. **එකම නීතිය: මේක හරි, මේකෙන් හදපු දෙයක් හරි ප්‍රසිද්ධ කරනවා නම් (වෙබ් අඩවියක දැම්මත්), ඒකේ සම්පූර්ණ source code එකත් මේ license එකෙන්ම දෙන්න ඕන.**
